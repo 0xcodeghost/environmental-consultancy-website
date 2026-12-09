@@ -7,7 +7,7 @@ A dynamic, fully responsive corporate website with a **custom PHP admin panel (C
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)
 
-**Live demo:** https://YOUR-DOMAIN.com
+**Live demo:** https://greencoesg.com/
 
 ![Home page](docs/screenshots/home.png)
 
