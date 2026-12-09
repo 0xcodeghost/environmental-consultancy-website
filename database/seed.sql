@@ -1,0 +1,31 @@
+INSERT INTO settings (setting_key, setting_value) VALUES
+('company_name', 'Company Name'),
+('tagline', 'Environmental & Sustainability Consultancy'),
+('footer_about', 'Environmental consultancy and sustainability solutions for businesses, organizations and institutions.'),
+('secp_number', ''),
+('email', 'info@example.com'),
+('notify_email', ''),
+('phone', '+92 000 0000000'),
+('whatsapp', ''),
+('address', 'Office address, Pakistan'),
+('working_hours', 'Mon - Sat, 9:00 AM - 5:00 PM'),
+('google_maps_embed', ''),
+('facebook_url', ''),
+('linkedin_url', ''),
+('instagram_url', ''),
+('youtube_url', ''),
+('meta_description', 'Environmental consultancy and sustainability solutions in Pakistan.'),
+('home_hero_title', 'Practical environmental and sustainability solutions'),
+('home_hero_text', 'We help businesses, organizations and institutions understand their environmental impact and move toward a more sustainable future.'),
+('home_intro_title', 'Environmental consulting you can rely on'),
+('home_intro_text', 'We provide environmental and sustainability consulting services, including environmental impact assessment, environmental monitoring, water resource assessment, ESG consultancy and carbon footprint assessment.\n\nOur work supports organizations that want to meet environmental requirements, reduce risks and improve their environmental performance.'),
+('about_intro', 'We are an environmental consultancy that supports businesses, organizations and institutions with practical sustainability solutions.\n\nOur services cover environmental assessments, monitoring, water resources, ESG, carbon footprint and environmental management.'),
+('mission', 'To support organizations with clear, practical and responsible environmental consulting.'),
+('vision', 'A future where businesses and communities grow while protecting the environment.');
+
+INSERT INTO blog_categories (name, slug) VALUES
+('Sustainability', 'sustainability'),
+('Environmental Compliance', 'environmental-compliance'),
+('Water & Climate', 'water-climate'),
+('ESG & Carbon', 'esg-carbon'),
+('Company News', 'company-news');

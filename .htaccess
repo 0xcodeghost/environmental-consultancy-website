@@ -1,0 +1,47 @@
+# ---------- Security ----------
+Options -Indexes
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Content-Security-Policy "frame-ancestors 'self'"
+</IfModule>
+
+# Never serve these file types
+<FilesMatch "\.(sql|log|md|bak|ini|inc|sh|lock)$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 404 /\.git
+
+# ---------- Friendly error pages ----------
+# (change the path if your folder name or domain changes)
+ErrorDocument 404 /environmental-consultancy/404.php
+ErrorDocument 500 /environmental-consultancy/500.html
+
+# ---------- Clean addresses for sitemap and robots ----------
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^sitemap\.xml$ sitemap.php [L]
+  RewriteRule ^robots\.txt$ robots.php [L]
+
+  # On the LIVE server, after SSL is active (Step 14), remove the # from these two lines:
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# ---------- Speed ----------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType text/javascript "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+</IfModule>

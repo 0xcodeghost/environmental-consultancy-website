@@ -1,0 +1,35 @@
+# Secrets and local settings
+/includes/db.php
+.env
+
+# User uploads and private files (the .htaccess security rules ARE kept)
+/uploads/*
+!/uploads/.htaccess
+/storage/*
+!/storage/.htaccess
+
+# Client branding and photos (add your own, see assets/images/README.md)
+/assets/images/logo*.png
+/assets/images/favicon.png
+/assets/images/hero.jpg
+/assets/images/intro.jpg
+/assets/images/about.jpg
+/assets/images/og-default.jpg
+
+# Backups, archives and logs
+*.sql
+!/database/schema.sql
+!/database/seed.sql
+*.zip
+*.bak
+*.log
+
+# Test and setup files
+/test-db.php
+/setup-admin.php
+
+# Editor and system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
